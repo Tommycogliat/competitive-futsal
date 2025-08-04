@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Campionato</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f0f0f0;
+    }
+    header {
+      background-color: #001f3f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding: 20px;
+      gap: 20px;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      flex: 1;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    select {
+      margin-bottom: 20px;
+      padding: 10px;
+      font-size: 1em;
+    }
+    h2 {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Campionato</h1>
+</header>
+
+<div style="padding: 20px;">
+  <label for="season">Seleziona stagione:</label>
+  <select id="season" onchange="changeSeason(this.value)">
+    <option value="1">Stagione 1</option>
+    <option value="2">Stagione 2</option>
+    <option value="3">Stagione 3</option>
+    <option value="4">Stagione 4</option>
+  </select>
+</div>
+
+<div class="container">
+  <div class="box" id="classifica">
+    <h2>Classifica</h2>
+    <table>
+      <tr><th>Pos</th><th>Squadra</th><th>Punti</th></tr>
+      <tr><td>1</td><td>Squadra A</td><td>12</td></tr>
+      <tr><td>2</td><td>Squadra B</td><td>9</td></tr>
+      <tr><td>3</td><td>Squadra C</td><td>6</td></tr>
+    </table>
+  </div>
+
+  <div class="box" id="statistiche">
+    <h2>Statistiche Giocatori</h2>
+    <table>
+      <tr><th>Giocatore</th><th>Gol</th><th>Assist</th></tr>
+      <tr><td>Mario</td><td>5</td><td>2</td></tr>
+      <tr><td>Luca</td><td>3</td><td>4</td></tr>
+    </table>
+  </div>
+
+  <div class="box" id="partite">
+    <h2>Partite</h2>
+    <table>
+      <tr><th>Giornata</th><th>Risultato</th></tr>
+      <tr><td>1</td><td>Squadra A 3 - 1 Squadra B</td></tr>
+      <tr><td>2</td><td>Squadra C 2 - 2 Squadra A</td></tr>
+    </table>
+  </div>
+</div>
+
+<script>
+  function changeSeason(season) {
+    alert("Qui puoi collegare contenuti dinamici per la stagione " + season);
+  }
+</script>
+
+</body>
+</html>
